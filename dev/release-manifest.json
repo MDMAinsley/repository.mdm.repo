@@ -7,8 +7,8 @@
       "version": "1.0.1"
     },
     "plugin.video.mdm.flix": {
-      "commit": "3acb42c3c5de2378af35b0bacd4cce079ca6c287",
-      "version": "0.17.37"
+      "commit": "7e9c91d0728b3f08cd073a1f1c408c1b9534bc24",
+      "version": "0.17.38"
     },
     "script.mdm.conf": {
       "commit": "d9017d7abfe2d3c29b1e7eb49191be59be5579f0",
@@ -33,7 +33,7 @@
   },
   "archives": {
     "repository.mdm.repo": "3218bf167e5988f239d1fc46de0d80bd",
-    "plugin.video.mdm.flix": "9526141d0dd4817669f589148b35ab51",
+    "plugin.video.mdm.flix": "791c11170b6e9257d32d83217874d7be",
     "script.mdm.conf": "2339ba7fbeb0f9df29ff91f32dc4a965",
     "script.mdm.core": "aeac1fc74c846961ab567b3aee53bba1",
     "script.mdm.link": "701bf40895f8824af9655d1f4a089cc8",
@@ -41,11 +41,11 @@
     "service.subtitles.mdm.subs": "9654b1fd3cabfc7afe843d361ac504dd"
   },
   "files": {
-    "addons.xml": "4c2d77c7f401bbaa88806e525d657fe0ad1b8774184bf207728ee46e5893d9ba",
-    "addons.xml.md5": "ad6a85ec7c7823623f89fa219d5c78c2e002ada54c4faba7247cde0461dc72fe",
+    "addons.xml": "27fdf617a141bd8d4646916db00c8a2534cc8d771580cd7206a19f106dd89b18",
+    "addons.xml.md5": "4485136f5d36a653cf0458a9e2ffcb4ac4aa72da8f030e1384dc042202571939",
     "index.html": "434ab3b0709d4e17d3aa0884ef3db82c736481d7d85f72b4d5042465d2fa2af8",
     "plugin.video.mdm.flix/LICENSE.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
-    "plugin.video.mdm.flix/addon.xml": "ccc7007ecc9b5879007fe4a62e7f9fcdc6e6e4731067a67278c26484b7657dc6",
+    "plugin.video.mdm.flix/addon.xml": "462ca303d8e851b79358ca5719f852bb74ee409f540b7a03de267fb629ecc9eb",
     "plugin.video.mdm.flix/changelog-0.0.28.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "plugin.video.mdm.flix/changelog-0.1.0.txt": "4d66230035efe28bc57dc6c8704408058cfc2f350608efd050624ae32ee45262",
     "plugin.video.mdm.flix/changelog-0.10.0.txt": "9cc974b4e72f33c4d4965ef9e3d605057df639319b407fde929a310079150be8",
@@ -201,6 +201,8 @@
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.36.zip.md5": "dd658c66ba08526ce841b06cfa1bc4ae4c0065aa942b3f2a0894faf4d21259ba",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.37.zip": "2dd815753be8c8d20c90685f9687caf861ecc9144c32b66f789d7d7069d7dfe7",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.37.zip.md5": "d88d7ecdd599f7258fa599ba314b10e30a86334e43204189c7cacd1e9457c88c",
+    "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.38.zip": "febe165f8db066f7152b181ddf701d3d3110158b94e8ac85da52dc724bae21ac",
+    "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.38.zip.md5": "c761e873f076dc4800f96273e6552261f84601fff0fa0fc4e904902ad347be4e",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.4.zip": "8f98c043565a968fa44695cfa2d8042f273c9eceb14b5eae2800b48e8cf6f394",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.4.zip.md5": "e2cabac85bcd99d3875c1e9ebdcf8350a48a14d66d37e1e3693f4e13265bff47",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.5.zip": "b7e5ab9863495bcc11ac46a56260fa8b46257d61d222f796f617bb130d66c1e6",
