@@ -3,8 +3,8 @@
   "channel": "dev",
   "source": {
     "repository.mdm.repo": {
-      "commit": "d687205b07e12defad3dd243e24af05cf2ca95c2",
-      "version": "1.0.1"
+      "commit": "2343739d8aa9619fb98cfd27a22327844bd3e843",
+      "version": "1.0.2"
     },
     "plugin.video.mdm.flix": {
       "commit": "4d2d9a6f9e6d7e90832ad592747b61172f76e817",
@@ -27,12 +27,12 @@
       "version": "0.3.22"
     },
     "service.subtitles.mdm.subs": {
-      "commit": "d687205b07e12defad3dd243e24af05cf2ca95c2",
+      "commit": "2343739d8aa9619fb98cfd27a22327844bd3e843",
       "version": "0.2.1"
     }
   },
   "archives": {
-    "repository.mdm.repo": "3218bf167e5988f239d1fc46de0d80bd",
+    "repository.mdm.repo": "6ec191afb594f34fb1c61e86bd00175f",
     "plugin.video.mdm.flix": "c38142987d313380a2fd01f53d1fecb3",
     "script.mdm.conf": "2339ba7fbeb0f9df29ff91f32dc4a965",
     "script.mdm.core": "aeac1fc74c846961ab567b3aee53bba1",
@@ -41,9 +41,11 @@
     "service.subtitles.mdm.subs": "9654b1fd3cabfc7afe843d361ac504dd"
   },
   "files": {
-    "addons.xml": "2092ab4ef1d77dee32b16dbab0e62186e2bc8b67b48a98d3a7ec8c91e95b0162",
-    "addons.xml.md5": "1a2454891aa4fa77b1ce7e4b8ae7fec103af74ab116310efc1a9e8c1bf9f257e",
-    "index.html": "c42c59279e69e62be471ea2115de05acb891378a1e60d335c513d91052d35195",
+    "addons.xml": "9014d80c3e98b11646f0d58a5cd48cfa9795af3945771eea740ac5e979d3e16e",
+    "addons.xml.gz": "bd25137976c6a746074cdc40c21637f3b945adf807ad0457897ce4c0ec653e4e",
+    "addons.xml.gz.md5": "8675442f7f77e23ebb4c4c8446f1cacddfd0d1395c6724815527783bf7dfcad7",
+    "addons.xml.md5": "6669e17cc5f9fb61a48c71fca055a2e8777b1927f4be0dd7f02b81409eaec1b1",
+    "index.html": "70d0191838dff17632e0d1e2644e5ccce7323cac68eafe965326729ba52afd11",
     "plugin.video.mdm.flix/LICENSE.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
     "plugin.video.mdm.flix/addon.xml": "dc8c0754d9475630e2b8b2f3c0ff45ca1ebe5d4e048d3308aa6458c075500512",
     "plugin.video.mdm.flix/changelog-0.0.28.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -243,8 +245,10 @@
     "repository.mdm.repo.dev-1.0.0.zip.md5": "0890dd9087c87a186ec96dfb7ff1499e039570da46c610d4913979c75fe15cd6",
     "repository.mdm.repo.dev-1.0.1.zip": "318b7682138b9aeaee9e4b4ad63851818fc73d0ed8137db79ea46f7cd7ae8fa8",
     "repository.mdm.repo.dev-1.0.1.zip.md5": "42231ba0fd88367e951c32450de538ae586d32e07cfc54b3c6066008301fcba2",
+    "repository.mdm.repo.dev-1.0.2.zip": "aa83d1c7962865aabc12bc4dda3198c7307ae52992917fb58b821f87c03d794a",
+    "repository.mdm.repo.dev-1.0.2.zip.md5": "99f742b16de54f4f5b4d530e1e8a0a0d8d1c47d7814eaec12df80f39533bb63e",
     "repository.mdm.repo.dev/LICENSE.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
-    "repository.mdm.repo.dev/addon.xml": "0c9582b0a879fb5aff8209039a626eccca6414cc866c2e549090ac1e6c55031c",
+    "repository.mdm.repo.dev/addon.xml": "fcba6d66d73b30381ce665986de8b23b62ac04494b9374b949ea1cab27ed1b70",
     "repository.mdm.repo.dev/changelog-1.0.0.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "repository.mdm.repo.dev/changelog-1.0.1.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "repository.mdm.repo.dev/fanart.jpg": "a1cc50869407617e20541d019534986e003cbc4b8383678cc61dc6ed9c6ff527",
@@ -253,6 +257,8 @@
     "repository.mdm.repo.dev/repository.mdm.repo.dev-1.0.0.zip.md5": "0890dd9087c87a186ec96dfb7ff1499e039570da46c610d4913979c75fe15cd6",
     "repository.mdm.repo.dev/repository.mdm.repo.dev-1.0.1.zip": "318b7682138b9aeaee9e4b4ad63851818fc73d0ed8137db79ea46f7cd7ae8fa8",
     "repository.mdm.repo.dev/repository.mdm.repo.dev-1.0.1.zip.md5": "42231ba0fd88367e951c32450de538ae586d32e07cfc54b3c6066008301fcba2",
+    "repository.mdm.repo.dev/repository.mdm.repo.dev-1.0.2.zip": "aa83d1c7962865aabc12bc4dda3198c7307ae52992917fb58b821f87c03d794a",
+    "repository.mdm.repo.dev/repository.mdm.repo.dev-1.0.2.zip.md5": "99f742b16de54f4f5b4d530e1e8a0a0d8d1c47d7814eaec12df80f39533bb63e",
     "script.mdm.conf/LICENSE.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
     "script.mdm.conf/addon.xml": "93c9e36860dc633401694bd033eee125ca420d6c4eaf277da81d508397dbaf08",
     "script.mdm.conf/changelog-0.0.1.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
