@@ -24,7 +24,7 @@
     </assets>
   </extension>
   
-</addon><addon id="plugin.video.mdm.flix" name="MDM Flix" version="0.17.40" provider-name="MDM">
+</addon><addon id="plugin.video.mdm.flix" name="MDM Flix" version="0.17.41" provider-name="MDM">
 
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
@@ -106,11 +106,11 @@
     </assets>
   </extension>
   
-</addon><addon id="skin.mdm.skin" name="MDM Skin" version="0.3.23" provider-name="MDMAinsley">
+</addon><addon id="skin.mdm.skin" name="MDM Skin" version="0.4.0" provider-name="MDMAinsley">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="xbmc.gui" version="5.17.0" />
-    <import addon="plugin.video.mdm.flix" version="0.17.40" />
+    <import addon="plugin.video.mdm.flix" version="0.17.41" />
   </requires>
   <extension point="xbmc.gui.skin">
     <res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -123,8 +123,8 @@
     <res width="2160" height="1080" aspect="18:9" default="false" folder="xml" />
   </extension>
   <extension point="xbmc.addon.metadata">
-    <summary>MDM artwork home with an adaptive basic mode</summary>
-    <description>Kodi 21/22 development skin: featured titles, Continue Watching, your selected list, trending films and shows, setup and standard Kodi playback controls.</description>
+    <summary>MDM cinematic home with Midnight Amethyst themes</summary>
+    <description>A cinematic Full home, adaptive lightweight modes, coordinated MDM themes, custom settings and consistent dark dialogs for Kodi 21/22.</description>
     <platform>all</platform>
     <assets>
       <icon>icon.png</icon>
