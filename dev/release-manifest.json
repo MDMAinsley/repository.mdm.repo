@@ -7,8 +7,8 @@
       "version": "1.0.2"
     },
     "plugin.video.mdm.flix": {
-      "commit": "68f9a02d1685142574abc0ed7a0c857bdce73619",
-      "version": "0.17.43"
+      "commit": "0283924d5c48ecda68456165104c27fd21cb3a16",
+      "version": "0.17.44"
     },
     "script.mdm.conf": {
       "commit": "d9017d7abfe2d3c29b1e7eb49191be59be5579f0",
@@ -23,8 +23,8 @@
       "version": "0.4.11"
     },
     "skin.mdm.skin": {
-      "commit": "9616e52bc2198f2381e0c51e3db0de741ccf1358",
-      "version": "0.4.2"
+      "commit": "78f56fcedc0c140e34abfaffb8fa0bb94ea9f3cd",
+      "version": "0.4.3"
     },
     "service.subtitles.mdm.subs": {
       "commit": "2343739d8aa9619fb98cfd27a22327844bd3e843",
@@ -33,21 +33,21 @@
   },
   "archives": {
     "repository.mdm.repo": "6ec191afb594f34fb1c61e86bd00175f",
-    "plugin.video.mdm.flix": "16b0eb452a71452dbd141b32b551b27d",
+    "plugin.video.mdm.flix": "ad172e835dee680f3f2204c5b0296399",
     "script.mdm.conf": "2339ba7fbeb0f9df29ff91f32dc4a965",
     "script.mdm.core": "aeac1fc74c846961ab567b3aee53bba1",
     "script.mdm.link": "3b17b712ea887614505a367e3cb666d2",
-    "skin.mdm.skin": "832d82075d1551e05930ff660f0601c7",
+    "skin.mdm.skin": "797e0bf59ae08d0a55152503b4433788",
     "service.subtitles.mdm.subs": "9654b1fd3cabfc7afe843d361ac504dd"
   },
   "files": {
-    "addons.xml": "07b97ea0e357ce083da07de5d5858c95a2825e3fc4ac4e00422c74a714c680f9",
-    "addons.xml.gz": "588e36117bc08abee12578c662b84aba990328866348043cd7e4055f88e381b4",
-    "addons.xml.gz.md5": "b04e61e0c8c5e4c9410de40704561a3f4e4de6a877697e9b6ed127530354fdd0",
-    "addons.xml.md5": "c1f7c1ba3d0b237af194f70e23786148d9ad8abf1321beec6a6116f32e63c520",
+    "addons.xml": "ef7fceb6f327beb4bfbcb420000448f5c9d708d8df1e6198cd4cbbf9c79ac81b",
+    "addons.xml.gz": "ff309249644eb6255cbedaf6ad5bc9f376ec220063567d3a45052d1c797c3454",
+    "addons.xml.gz.md5": "c111f872057ca0648c3d767796272940193cc3906a108e5f954e78069512c96e",
+    "addons.xml.md5": "282499a732191a53db53b24041d019bc095db11db76be2a1926e8a714feaaefe",
     "index.html": "70d0191838dff17632e0d1e2644e5ccce7323cac68eafe965326729ba52afd11",
     "plugin.video.mdm.flix/LICENSE.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
-    "plugin.video.mdm.flix/addon.xml": "07022796a26c453c465ed17bd915d574b3efed5f04383f066903ab5d07b68055",
+    "plugin.video.mdm.flix/addon.xml": "71e3254f4b0a92add1a4273141d2466e3953fd6f65920fb2d382dee904e0e293",
     "plugin.video.mdm.flix/changelog-0.0.28.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "plugin.video.mdm.flix/changelog-0.1.0.txt": "4d66230035efe28bc57dc6c8704408058cfc2f350608efd050624ae32ee45262",
     "plugin.video.mdm.flix/changelog-0.10.0.txt": "9cc974b4e72f33c4d4965ef9e3d605057df639319b407fde929a310079150be8",
@@ -217,6 +217,8 @@
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.42.zip.md5": "32c56b0b6902d311540623b95bf772aec74785cb241d3dd990d0bacd8f37f611",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.43.zip": "4ae639a495615c2c35ddd1e0148a9d70cccb0a8cc70726cbe2b30033eeb35267",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.43.zip.md5": "40be3d7221a633934da5b6b51af61d6616afd95d2707ec71cfae64ea323dcf5d",
+    "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.44.zip": "14cc4df51a051bf263526794666dff44171a7273b25df55738ce2dc8dc21d90a",
+    "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.44.zip.md5": "07bb06d89c78e8db2ac023fd349b69615c26d28f8c221a0b2d428bd02334c076",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.5.zip": "b7e5ab9863495bcc11ac46a56260fa8b46257d61d222f796f617bb130d66c1e6",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.5.zip.md5": "cbb08018c8d2bc839febbbeb48d874796c9b6a2ca14f49ae048f20af117ba263",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.6.zip": "4ca50665bcdd8e0d5b99de852aa519538737b1a9e6ba083cdb77c9bec8fc0f9e",
@@ -377,7 +379,7 @@
     "service.subtitles.mdm.subs/service.subtitles.mdm.subs-0.2.1.zip": "d36ba0fa812e15edf83799307ed05ce283f6fe50c19c502997d703d0935b9f38",
     "service.subtitles.mdm.subs/service.subtitles.mdm.subs-0.2.1.zip.md5": "9ff97c36a9427c64aacf464738537352a87aed9435745c311dcf81443110fb40",
     "skin.mdm.skin/LICENSE.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
-    "skin.mdm.skin/addon.xml": "942c40b92d231df4f6d699d0224a278efb8cebe10ca715ce80eaf6a35ad74cc8",
+    "skin.mdm.skin/addon.xml": "38d2850a4690198ccbddc7c632aeefb710fb09c370e4d982e2aad68b240d9359",
     "skin.mdm.skin/changelog-0.0.2.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "skin.mdm.skin/changelog-0.1.0.txt": "9293df4d9180420c8f2d9fb25fffeeb3dc54eae5ae5746cb4a2978eaec56d682",
     "skin.mdm.skin/changelog-0.1.1.txt": "14c620f5f815ac0bdbdfeb55f98b133db297e9a303190346201bc8e037219ab6",
@@ -451,6 +453,8 @@
     "skin.mdm.skin/skin.mdm.skin-0.4.1.zip": "dfc1a03c9cec9e713fd02cfbce0e5a5eca868b4d6d668f6574e517ccd45add40",
     "skin.mdm.skin/skin.mdm.skin-0.4.1.zip.md5": "b916be428826b8c25f7a72f0478a65919d24450065bf6550895fa93f0e52d970",
     "skin.mdm.skin/skin.mdm.skin-0.4.2.zip": "df6475faeb8bfec9ecd75b0aed2dd46dd7bc7677c85e4ce6ea478b5a84de4353",
-    "skin.mdm.skin/skin.mdm.skin-0.4.2.zip.md5": "bac54712f4988254fa804457b4727b6703b5e4cc9a86a544f62a94a4212c03ac"
+    "skin.mdm.skin/skin.mdm.skin-0.4.2.zip.md5": "bac54712f4988254fa804457b4727b6703b5e4cc9a86a544f62a94a4212c03ac",
+    "skin.mdm.skin/skin.mdm.skin-0.4.3.zip": "bf2545cf9c9f7aaf1ce543b71c926470ba50444defb8addc6c485d6e9257d0a0",
+    "skin.mdm.skin/skin.mdm.skin-0.4.3.zip.md5": "f2b7b99ce9c5c57cc85c2db9571b0e5001177bd622b527682dc98bdd6ce1aac5"
   }
 }
