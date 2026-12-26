@@ -7,12 +7,12 @@
       "version": "1.0.2"
     },
     "plugin.video.mdm.flix": {
-      "commit": "c12da919b2ab4ab5a2876ec63d8144fea87a4463",
-      "version": "0.17.45"
+      "commit": "f24b72ec9f739c7749db6ce9ce9198499e5ddc63",
+      "version": "0.17.46"
     },
     "script.mdm.conf": {
-      "commit": "d9017d7abfe2d3c29b1e7eb49191be59be5579f0",
-      "version": "0.4.9"
+      "commit": "6dc0ecc469f257108742064377ed656e9d4bd56d",
+      "version": "0.4.10"
     },
     "script.mdm.core": {
       "commit": "4ea669e59b290c2847fb66fc3f6ea83f09bf9b82",
@@ -23,8 +23,8 @@
       "version": "0.4.11"
     },
     "skin.mdm.skin": {
-      "commit": "c50c4b756f9f54e2c9cbec1f4552d20cf1a81d55",
-      "version": "0.4.4"
+      "commit": "a68598e3a0b33f584dd2853e7bef51732c4fe54f",
+      "version": "0.4.5"
     },
     "plugin.video.youtube": {
       "commit": "dbf3d64774260ed98b72c0119c447b8c1792ffc5",
@@ -37,22 +37,22 @@
   },
   "archives": {
     "repository.mdm.repo": "6ec191afb594f34fb1c61e86bd00175f",
-    "plugin.video.mdm.flix": "3b9524baa1fe8571801874d4bfa43418",
-    "script.mdm.conf": "2339ba7fbeb0f9df29ff91f32dc4a965",
+    "plugin.video.mdm.flix": "0a65e2e9e2223477c8db41b17910569e",
+    "script.mdm.conf": "1d166b4566f0c6dde9d922f967a84d50",
     "script.mdm.core": "aeac1fc74c846961ab567b3aee53bba1",
     "script.mdm.link": "3b17b712ea887614505a367e3cb666d2",
-    "skin.mdm.skin": "3daba15bd9738112436ef30bf08a6bff",
+    "skin.mdm.skin": "1bb527360208d5c274f6347ded4d0bb2",
     "plugin.video.youtube": "15348758fa205859084bfa93bbd34b85",
     "service.subtitles.mdm.subs": "9654b1fd3cabfc7afe843d361ac504dd"
   },
   "files": {
-    "addons.xml": "81ebd12c12fa7dc2db35119419e739acbb364262fb16152913a033d157c525ac",
-    "addons.xml.gz": "478bda3d7279f049474d61604bbe53efeacf7bcc8bf582ba995d8542086b91b9",
-    "addons.xml.gz.md5": "7a2ee2d880ee4749eb60634be76bce0067c7e9f5541edfbab4eb508a372319fd",
-    "addons.xml.md5": "43463f325ed7910334ad3aa17ad5c93a432f58170047db7ad915e0aa05af26f4",
+    "addons.xml": "8376db5ecf1321dbfae7ab46c3ed79dfef6475a107cafd10b59498534b267877",
+    "addons.xml.gz": "40df2372a98bd523446c7587a2247740d73253039e61376173131d984c28bb26",
+    "addons.xml.gz.md5": "041a6cb6f5fefd8dcf8d165673dd5b3d41f94449fa09aa8833e4f087cee5879f",
+    "addons.xml.md5": "2f78456623b429f117078c5236ac2b91d249c26a4ca2f06cd26ceefa82052e2b",
     "index.html": "70d0191838dff17632e0d1e2644e5ccce7323cac68eafe965326729ba52afd11",
     "plugin.video.mdm.flix/LICENSE.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
-    "plugin.video.mdm.flix/addon.xml": "89ac540d975abc59cb9abdfa50c81690fba25e50ccaac87005f3bc7f99b878d2",
+    "plugin.video.mdm.flix/addon.xml": "4c64fbad017548fd75dcc3c995465efee366156ab67d40ee1c2a3365437b0bc3",
     "plugin.video.mdm.flix/changelog-0.0.28.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "plugin.video.mdm.flix/changelog-0.1.0.txt": "4d66230035efe28bc57dc6c8704408058cfc2f350608efd050624ae32ee45262",
     "plugin.video.mdm.flix/changelog-0.10.0.txt": "9cc974b4e72f33c4d4965ef9e3d605057df639319b407fde929a310079150be8",
@@ -226,6 +226,8 @@
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.44.zip.md5": "07bb06d89c78e8db2ac023fd349b69615c26d28f8c221a0b2d428bd02334c076",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.45.zip": "1753abe6857c096d05d7c0425512dcd4d03f8e72b396041049a05c229f03ab75",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.45.zip.md5": "2da378736cf1eafbd77bb090fbc42b70574c4f759fcb738942ef6374ac00c837",
+    "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.46.zip": "f3acd9d7b64a674eae2081a4fa9636a5514209e7694602cbd7a799a755206f71",
+    "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.46.zip.md5": "7ad42d1676ca20c41fd017b1f9915f4a80947c439c699e999a09811412901c64",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.5.zip": "b7e5ab9863495bcc11ac46a56260fa8b46257d61d222f796f617bb130d66c1e6",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.5.zip.md5": "cbb08018c8d2bc839febbbeb48d874796c9b6a2ca14f49ae048f20af117ba263",
     "plugin.video.mdm.flix/plugin.video.mdm.flix-0.17.6.zip": "4ca50665bcdd8e0d5b99de852aa519538737b1a9e6ba083cdb77c9bec8fc0f9e",
@@ -282,7 +284,7 @@
     "repository.mdm.repo.dev/repository.mdm.repo.dev-1.0.2.zip": "aa83d1c7962865aabc12bc4dda3198c7307ae52992917fb58b821f87c03d794a",
     "repository.mdm.repo.dev/repository.mdm.repo.dev-1.0.2.zip.md5": "99f742b16de54f4f5b4d530e1e8a0a0d8d1c47d7814eaec12df80f39533bb63e",
     "script.mdm.conf/LICENSE.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
-    "script.mdm.conf/addon.xml": "93c9e36860dc633401694bd033eee125ca420d6c4eaf277da81d508397dbaf08",
+    "script.mdm.conf/addon.xml": "44188c6d847196ca26b560f46f223bd6da35810cab5182b9a3cf39dab9ffee0e",
     "script.mdm.conf/changelog-0.0.1.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "script.mdm.conf/changelog-0.1.0.txt": "137f7ad97f15c97bebbb772bddd11ccc46b5e29d3c4d383deb2abf8f7f91e097",
     "script.mdm.conf/changelog-0.2.0.txt": "aa0075b263671992f7e5d87033c1251ce384b0116f29011c3366bb3e83a6a1e8",
@@ -305,6 +307,8 @@
     "script.mdm.conf/script.mdm.conf-0.4.0.zip.md5": "54e241c60e4efaa253ff6f7d543642a04cc5b49393ca389ba5c8d76d997a11db",
     "script.mdm.conf/script.mdm.conf-0.4.1.zip": "be9d6eb9e7d5115be1c5be17d6b38626c6d554c25981459cc8594dc7aec35a51",
     "script.mdm.conf/script.mdm.conf-0.4.1.zip.md5": "b5ddfcb6e9d10438f6d6c32508b7fba01e5668338d3ddb72e7b3fcf4ba20465a",
+    "script.mdm.conf/script.mdm.conf-0.4.10.zip": "b0a95305c6149ec0dab495440f424e930cc4421ab113bf456b62aadc091ca2fc",
+    "script.mdm.conf/script.mdm.conf-0.4.10.zip.md5": "0c0842d4250733ed938735837b84dc009d0d759c8176ecc8ef7464e9c73d7dbd",
     "script.mdm.conf/script.mdm.conf-0.4.2.zip": "8fbbf82df9ed497b0882b1084eb601760d9d319c7832c43ee07fa54c8390375b",
     "script.mdm.conf/script.mdm.conf-0.4.2.zip.md5": "ff26385f7f51c8ba6dc6822d1d4e8a9e0eb908a9b2a00129d9d542a0f3dc28f2",
     "script.mdm.conf/script.mdm.conf-0.4.3.zip": "a2e7613034acbf037354f3772e11dcebd0c4045a00ac7803667fd430c5b47e1d",
@@ -391,7 +395,7 @@
     "service.subtitles.mdm.subs/service.subtitles.mdm.subs-0.2.1.zip": "d36ba0fa812e15edf83799307ed05ce283f6fe50c19c502997d703d0935b9f38",
     "service.subtitles.mdm.subs/service.subtitles.mdm.subs-0.2.1.zip.md5": "9ff97c36a9427c64aacf464738537352a87aed9435745c311dcf81443110fb40",
     "skin.mdm.skin/LICENSE.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
-    "skin.mdm.skin/addon.xml": "187acd20e6f577d976177d6eb5610eb37a2822de92c59295e961f5fcd797323c",
+    "skin.mdm.skin/addon.xml": "7b82a521c1927a4d302fd2593e151a90f6e7e37a07a49e972fca6bca50152155",
     "skin.mdm.skin/changelog-0.0.2.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "skin.mdm.skin/changelog-0.1.0.txt": "9293df4d9180420c8f2d9fb25fffeeb3dc54eae5ae5746cb4a2978eaec56d682",
     "skin.mdm.skin/changelog-0.1.1.txt": "14c620f5f815ac0bdbdfeb55f98b133db297e9a303190346201bc8e037219ab6",
@@ -469,6 +473,8 @@
     "skin.mdm.skin/skin.mdm.skin-0.4.3.zip": "bf2545cf9c9f7aaf1ce543b71c926470ba50444defb8addc6c485d6e9257d0a0",
     "skin.mdm.skin/skin.mdm.skin-0.4.3.zip.md5": "f2b7b99ce9c5c57cc85c2db9571b0e5001177bd622b527682dc98bdd6ce1aac5",
     "skin.mdm.skin/skin.mdm.skin-0.4.4.zip": "f8bd84b98512423a0c25701e247d866d6b8e556f9b53c0323ba60a13e9188c47",
-    "skin.mdm.skin/skin.mdm.skin-0.4.4.zip.md5": "6c3dfaffc300a883d6aae025ae19948b181fa842fdc58e560fd5171c1c6c26cc"
+    "skin.mdm.skin/skin.mdm.skin-0.4.4.zip.md5": "6c3dfaffc300a883d6aae025ae19948b181fa842fdc58e560fd5171c1c6c26cc",
+    "skin.mdm.skin/skin.mdm.skin-0.4.5.zip": "2726f0ecaf8524c2630872993a11b7ec18c22ac8054b2476ae99e1ca7801498d",
+    "skin.mdm.skin/skin.mdm.skin-0.4.5.zip.md5": "d089f0d2638c7a13db6756709dfd21b6d7559796270a21f0218d79394aa984e7"
   }
 }

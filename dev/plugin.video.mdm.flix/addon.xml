@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="plugin.video.mdm.flix"
        name="MDM Flix"
-       version="0.17.45"
+       version="0.17.46"
        provider-name="MDM">
 
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.mdm.core" version="1.0.0"/>
         <import addon="script.mdm.link" version="0.4.11"/>
+        <import addon="plugin.video.youtube" version="7.4.4a+mdm.2"/>
 		<import addon="inputstream.adaptive" optional="true"/>
         <import addon="script.module.cocoscrapers" version="1.0.39" optional="true"/>
     </requires>
