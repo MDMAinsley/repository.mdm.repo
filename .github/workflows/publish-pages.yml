@@ -19,6 +19,13 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Check the approved commit on temporary runners
+        if: runner.environment == 'self-hosted'
+        shell: bash
+        run: |
+          test "$GITHUB_REF" = "refs/heads/gh-pages"
+          test -n "$MDM_PAGES_APPROVED_COMMIT"
+          test "$GITHUB_SHA" = "$MDM_PAGES_APPROVED_COMMIT"
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
