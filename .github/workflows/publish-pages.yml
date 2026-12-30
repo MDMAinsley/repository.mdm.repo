@@ -10,7 +10,7 @@ permissions:
 jobs:
   publish:
     if: github.repository == 'MDMAinsley/repository.mdm.repo' && github.ref == 'refs/heads/gh-pages' && github.event_name == 'push'
-    runs-on: ${{ vars.MDM_PAGES_RUNNER || 'ubuntu-latest' }}
+    runs-on: [self-hosted, Linux, X64, mdm-pages-release]
     timeout-minutes: 15
     permissions:
       contents: read
