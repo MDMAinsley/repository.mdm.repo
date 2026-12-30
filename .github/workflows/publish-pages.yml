@@ -1,31 +1,34 @@
 name: Publish Kodi repository to Pages
-
 on:
   push:
-    branches:
-      - gh-pages
-
+    branches: [gh-pages]
 concurrency:
   group: mdm-pages-publish-v2
   cancel-in-progress: true
-
 permissions:
   contents: read
-
 jobs:
-  package:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+  publish:
+    runs-on: ${{ vars.MDM_PAGES_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Stage the repository files
+      - name: Stage and verify the repository files
         shell: bash
         run: |
           set -euo pipefail
           mkdir site
-          git archive --format=tar HEAD -- . ':!.github' | tar -xf - -C site
+          git archive --format=tar -o repository.tar HEAD -- . ':!.github'
+          tar -xf repository.tar -C site
           for channel in site site/dev; do
             test -s "$channel/addons.xml"
             test "$(md5sum "$channel/addons.xml" | cut -d ' ' -f 1)" = "$(cat "$channel/addons.xml.md5")"
@@ -33,17 +36,6 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
-
-  deploy:
-    needs: package
-    runs-on: ubuntu-latest
-    timeout-minutes: 35
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
+          retention-days: 1
       - uses: actions/deploy-pages@v5.0.1
         id: deployment
