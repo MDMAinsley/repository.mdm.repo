@@ -24,13 +24,14 @@
     </assets>
   </extension>
   
-</addon><addon id="plugin.video.mdm.flix" name="MDM Flix" version="0.17.46" provider-name="MDM">
+</addon><addon id="plugin.video.mdm.flix" name="MDM Flix" version="0.17.47" provider-name="MDM">
 
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.mdm.core" version="1.0.0" />
         <import addon="script.mdm.link" version="0.4.11" />
         <import addon="plugin.video.youtube" version="7.4.4a+mdm.2" />
+        <import addon="service.subtitles.mdm.subs" version="0.2.1" />
 		<import addon="inputstream.adaptive" optional="true" />
         <import addon="script.module.cocoscrapers" version="1.0.39" optional="true" />
     </requires>
@@ -107,11 +108,11 @@
     </assets>
   </extension>
   
-</addon><addon id="skin.mdm.skin" name="MDM Skin" version="0.4.5" provider-name="MDMAinsley">
+</addon><addon id="skin.mdm.skin" name="MDM Skin" version="0.4.6" provider-name="MDMAinsley">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="xbmc.gui" version="5.17.0" />
-    <import addon="plugin.video.mdm.flix" version="0.17.46" />
+    <import addon="plugin.video.mdm.flix" version="0.17.47" />
   </requires>
   <extension point="xbmc.gui.skin">
     <res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
